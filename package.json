@@ -51,7 +51,7 @@
         "@cloudflare/vitest-plugin": "^1.10.0",
         "@eslint/js": "^10.0.1",
         "@playwright/test": "^1.65.1",
-        "@trivago/prettier-plugin-sort-imports": "^6.0.3",
+        "@trivago/prettier-plugin-sort-imports": "^7.0.0",
         "@types/node": "~24.19.4",
         "@types/react": "^19.3.3",
         "@types/react-dom": "^19.3.0",
